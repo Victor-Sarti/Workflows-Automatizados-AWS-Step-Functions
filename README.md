@@ -1,4 +1,3 @@
-# Workflows-Automatizados-AWS-Step-Functions
 
 # AWS Step Functions — Minhas Anotações
  
